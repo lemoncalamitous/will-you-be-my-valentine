@@ -16,18 +16,19 @@ export default function Page() {
       "Are you sure?",
       "What if I asked really nicely?",
       "Pretty please",
-      "With a chocolate rice cake on top",
-      "What about a matcha frostie",
-      "PLEASE POOKIE",
+      "With a blueberry cheesecake on top",
+      "What about unli wings",
+      "PLEASE LOVE",
       "But :*(",
-      "I am going to die",
-      "Yep im dead",
-      "ok ur talking to nathan's ghost",
-      "please babe",
+      "I am going to die (jk)",
+      "Omae wa mo shindeiru",
+      "Nani"
+      "Cries for 3 days",
+      "please love hehe",
       ":((((",
       "PRETTY PLEASE",
-      "Estoy muerto",
-      "No :(",
+      "<insert Yuuri's song here>",
+      "Noooo :(",
     ];
 
     return phrases[Math.min(noCount, phrases.length - 1)];
